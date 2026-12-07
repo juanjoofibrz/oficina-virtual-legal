@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Confirmación de TikTok - BRZOFI</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #0d0f14; color: #e8e8e8; margin: 0; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 24px; line-height: 1.6; }
+  h1 { color: #00e5ff; font-size: 24px; }
+  code { display: block; background: #161a22; border: 1px solid #00e5ff; padding: 12px; word-break: break-all; border-radius: 6px; margin: 12px 0; }
+  button { background: #00e5ff; color: #0d0f14; border: 0; padding: 10px 16px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+  .aviso { color: #ff2d6f; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Confirmación de TikTok</h1>
+  <div id="ok" hidden>
+    <p>Copia este código y pégalo en la app BRZOFI, en el apartado «Código de TikTok».</p>
+    <code id="codigo"></code>
+    <button type="button" id="copiar">Copiar código</button>
+    <p id="copiado"></p>
+  </div>
+  <div id="error" class="aviso" hidden>
+    <p>TikTok no ha devuelto un código. Vuelve a la app y pulsa «Conectar cuenta de TikTok» otra vez.</p>
+  </div>
+</main>
+<script>
+  // La página solo muestra el código que TikTok añade a la dirección. No lo envía a ningún sitio.
+  var p = new URLSearchParams(window.location.search);
+  var codigo = p.get('code');
+  if (codigo) {
+    document.getElementById('codigo').textContent = codigo;
+    document.getElementById('ok').hidden = false;
+  } else {
+    document.getElementById('error').hidden = false;
+  }
+  document.getElementById('copiar').addEventListener('click', function () {
+    navigator.clipboard.writeText(codigo).then(function () {
+      document.getElementById('copiado').textContent = 'Código copiado.';
+    });
+  });
+</script>
+</body>
+</html>
