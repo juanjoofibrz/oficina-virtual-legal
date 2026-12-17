@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /tiktok-code.html
+Disallow: /politica-privacidad-web.html
+Disallow: /terminos-condiciones-web.html
+
+Sitemap: https://brzofi.com/sitemap.xml
