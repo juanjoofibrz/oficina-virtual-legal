@@ -1,17 +1,17 @@
 /* BRZofi · aviso de cookies y analíticas (Google Analytics solo se carga si la visita lo acepta) */
 (function () {
   'use strict';
-  var GA_ID = ''; // ID de medición de Google Analytics (G-XXXXXXXXXX). Vacío = sin analíticas ni aviso.
+  var GA_ID = 'GTM-WVCWH94D'; // etiqueta de Google (Google Analytics de brzofi.com). Vacío = sin analíticas ni aviso.
   var CLAVE = 'brzofi-cookies';
   function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return null; } }
   function guardar(v) { try { localStorage.setItem(CLAVE, v); } catch (e) {} }
   function cargarGA() {
     if (!GA_ID || window.__gaCargado) return; window.__gaCargado = true;
-    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+    var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/' + (/^GTM-/.test(GA_ID) ? 'gtm.js' : 'gtag/js') + '?id=' + encodeURIComponent(GA_ID);
     document.head.appendChild(s);
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date()); window.gtag('config', GA_ID, { anonymize_ip: true });
+    window.gtag('js', new Date()); if (!/^GTM-/.test(GA_ID)) window.gtag('config', GA_ID);
   }
   function borrarCookiesGA() {
     document.cookie.split(';').forEach(function (c) {
