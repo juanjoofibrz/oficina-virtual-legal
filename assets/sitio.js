@@ -1,7 +1,7 @@
 /* BRZofi · aviso de cookies y analíticas (Google Analytics solo se carga si la visita lo acepta) */
 (function () {
   'use strict';
-  var GA_ID = 'GTM-WVCWH94D'; // etiqueta de Google (Google Analytics de brzofi.com). Vacío = sin analíticas ni aviso.
+  var GA_ID = 'G-BQC45QVV0P'; // etiqueta de Google (Google Analytics de brzofi.com). Vacío = sin analíticas ni aviso.
   var CLAVE = 'brzofi-cookies';
   function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return null; } }
   function guardar(v) { try { localStorage.setItem(CLAVE, v); } catch (e) {} }
