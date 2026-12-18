@@ -60,7 +60,8 @@ footer a{color:#c9d3e3;display:block;margin:6px 0}footer .marca{color:#fff}foote
 .redes{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
 .btn.btn-yt{background:#d9002c;color:#fff;box-shadow:0 12px 30px -10px rgba(255,0,51,.75)}
 .btn.btn-tt{background:#000;color:#fff;border:1px solid rgba(255,255,255,.25);box-shadow:-3px -3px 0 0 #25f4ee,3px 3px 0 0 #fe2c55}
-.btn.btn-yt:hover,.btn.btn-tt:hover{filter:brightness(1.08)}
+.btn.btn-ig{background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);color:#fff;box-shadow:0 12px 30px -10px rgba(220,39,67,.75)}
+.btn.btn-yt:hover,.btn.btn-tt:hover,.btn.btn-ig:hover{filter:brightness(1.08)}
 .btn svg{flex:none}
 .redes-sec{background:linear-gradient(135deg,#0d1726,#14284b);border-radius:22px;padding:44px;color:#c9d3e3;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
 .redes-sec h2{color:#fff;margin:6px 0 8px}.redes-sec p{margin:0;max-width:520px}
