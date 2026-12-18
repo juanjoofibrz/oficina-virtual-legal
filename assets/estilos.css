@@ -82,5 +82,5 @@ a.linkbtn{background:none;border:0;padding:0;color:#c9d3e3;cursor:pointer;font:i
 .saltar{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;border-radius:8px;z-index:100}.saltar:focus{left:12px}
 footer .h4{color:#fff;margin:0 0 12px;font-size:15px;letter-spacing:0}
 footer .redes .btn{font-size:14px;padding:10px 14px}
-.hero .btn-yt,.hero .btn-tt,.redes-sec .btn-yt,.redes-sec .btn-tt{padding:16px 26px;font-size:17px}
+.hero .btn-yt,.hero .btn-tt,.hero .btn-ig,.redes-sec .btn-yt,.redes-sec .btn-tt,.redes-sec .btn-ig{padding:16px 26px;font-size:17px}
 [hidden]{display:none!important}
